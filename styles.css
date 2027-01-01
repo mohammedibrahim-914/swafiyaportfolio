@@ -134,11 +134,27 @@ p {
 }
 
 .brand-wordmark {
-  font-family: var(--font-display);
-  font-size: 1.65rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
+  display: inline-flex;
+  align-items: center;
   line-height: 1;
+}
+
+.brand-wordmark img {
+  height: 1.65rem;
+  width: auto;
+  display: block;
+}
+
+.brand-wordmark .wordmark-dark {
+  display: none;
+}
+
+.site-header.is-scrolled .brand-wordmark .wordmark-light {
+  display: none;
+}
+
+.site-header.is-scrolled .brand-wordmark .wordmark-dark {
+  display: block;
 }
 
 .site-nav {
@@ -281,13 +297,15 @@ p {
 }
 
 .hero-title {
-  font-family: var(--font-display);
-  font-size: clamp(4.75rem, 13vw, 10.5rem);
-  font-weight: 400;
-  line-height: 0.9;
-  letter-spacing: 0.08em;
-  text-indent: 0.08em;
+  margin: 0;
+  line-height: 0;
   animation: hero-rise 850ms var(--ease-smooth) both;
+}
+
+.hero-wordmark {
+  width: min(82vw, 620px);
+  height: auto;
+  display: block;
 }
 
 .hero-lead {
@@ -516,6 +534,15 @@ p {
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   gap: clamp(2.5rem, 6vw, 5.5rem);
   align-items: center;
+}
+
+.about-media .image-frame {
+  aspect-ratio: 1 / 1;
+}
+
+.headshot-img {
+  object-fit: cover;
+  object-position: center top;
 }
 
 .about-copy {
@@ -750,10 +777,14 @@ p {
 }
 
 .footer-brand {
-  font-family: var(--font-display);
-  font-size: 1.4rem;
-  letter-spacing: 0.14em;
-  color: var(--text-light);
+  display: inline-flex;
+  align-items: center;
+}
+
+.footer-brand img {
+  height: 1.4rem;
+  width: auto;
+  display: block;
 }
 
 .footer-note,
