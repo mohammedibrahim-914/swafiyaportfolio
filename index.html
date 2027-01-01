@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ASFIYA | Photography by Swafiya Hilal</title>
+    <meta
+      name="description"
+      content="ASFIYA is the photography studio of Swafiya Hilal in Istanbul, specializing in editorial, branding, portrait, wedding, and event photography."
+    />
+    <meta name="theme-color" content="#120f0d" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a href="#top" class="brand-wordmark" aria-label="ASFIYA home">ASFIYA</a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#packages">Packages</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <nav aria-label="Mobile">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#packages">Packages</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+
+    <main id="top">
+      <section class="hero" aria-label="Introduction">
+        <div class="hero-media">
+          <img
+            src="images/hero.jpg"
+            alt="Warm afternoon sunlight casting olive branch shadows across a textured plaster wall"
+            class="hero-image"
+          />
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero-content">
+          <h1 class="hero-title">ASFIYA</h1>
+          <p class="hero-lead">
+            Editorial, branding, and event photography by Swafiya Hilal in Istanbul.
+          </p>
+          <a href="#work" class="btn btn-light">View work</a>
+        </div>
+      </section>
+
+      <section class="section work-section" id="work">
+        <div class="container">
+          <div class="work-header reveal">
+            <h2>Selected work</h2>
+            <div class="filter-tabs" role="tablist" aria-label="Filter photography by category">
+              <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">
+                All
+              </button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="editorial">
+                Editorial
+              </button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="branding">
+                Branding
+              </button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="events">
+                Events
+              </button>
+            </div>
+          </div>
+
+          <div class="gallery-grid" id="gallery-grid">
+            <article class="gallery-item reveal" data-category="editorial">
+              <button
+                type="button"
+                class="gallery-trigger"
+                data-src="images/work-editorial-1.jpg"
+                data-title="Golden hour linen study"
+                data-meta="Editorial photography, Istanbul"
+                aria-label="View Golden hour linen study"
+              >
+                <div class="image-frame">
+                  <img
+                    src="images/work-editorial-1.jpg"
+                    alt="Editorial fashion portrait in ivory linen beside a sunlit plaster wall"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="gallery-caption">
+                  <h3>Golden hour linen study</h3>
+                  <p>Editorial</p>
+                </div>
+              </button>
+            </article>
+
+            <article class="gallery-item reveal" data-category="branding">
+              <button
+                type="button"
+                class="gallery-trigger"
+                data-src="images/work-branding-1.jpg"
+                data-title="Heirloom gold collection"
+                data-meta="Branding and product photography"
+                aria-label="View Heirloom gold collection"
+              >
+                <div class="image-frame">
+                  <img
+                    src="images/work-branding-1.jpg"
+                    alt="Sculptural gold chain necklaces and pearl earrings styled on warm travertine stone"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="gallery-caption">
+                  <h3>Heirloom gold collection</h3>
+                  <p>Branding</p>
+                </div>
+              </button>
+            </article>
+
+            <article class="gallery-item reveal" data-category="events">
+              <button
+                type="button"
+                class="gallery-trigger"
+                data-src="images/work-event-1.jpg"
+                data-title="Evening dialogue"
+                data-meta="Corporate and cultural events"
+                aria-label="View Evening dialogue"
+              >
+                <div class="image-frame">
+                  <img
+                    src="images/work-event-1.jpg"
+                    alt="Intimate evening panel talk inside a warmly lit architectural venue in Istanbul"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="gallery-caption">
+                  <h3>Evening dialogue</h3>
+                  <p>Events</p>
+                </div>
+              </button>
+            </article>
+
+            <article class="gallery-item reveal" data-category="branding">
+              <button
+                type="button"
+                class="gallery-trigger"
+                data-src="images/work-branding-2.jpg"
+                data-title="Objects in stillness"
+                data-meta="Branding and product photography"
+                aria-label="View Objects in stillness"
+              >
+                <div class="image-frame">
+                  <img
+                    src="images/work-branding-2.jpg"
+                    alt="Matte cream ceramic vessel with dried eucalyptus resting on a warm plaster pedestal"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="gallery-caption">
+                  <h3>Objects in stillness</h3>
+                  <p>Branding</p>
+                </div>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="statement-band" aria-label="Studio philosophy">
+        <div class="container statement-inner reveal">
+          <h2>Capture moments in pure detail</h2>
+          <p class="statement-rule">Curated · Refined · Timeless</p>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="container about-grid">
+          <div class="about-media reveal">
+            <div class="image-frame">
+              <img
+                src="images/work-portrait-1.jpg"
+                alt="Editorial studio portrait in warm taupe tones"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          <div class="about-copy reveal">
+            <h2>About Swafiya Hilal</h2>
+            <p>
+              I am Swafiya Hilal, founder and lead photographer of ASFIYA. Based in Istanbul,
+              I create calm, tactile imagery for brands, couples, and cultural gatherings that
+              value honesty and restraint.
+            </p>
+            <p>
+              Every frame is composed with natural light, considered texture, and careful
+              retouching so your story feels timeless long after the session ends.
+            </p>
+
+            <div class="services-block">
+              <h3>Disciplines</h3>
+              <ul class="services-list">
+                <li>Personal and group portraits</li>
+                <li>Weddings and engagements</li>
+                <li>Branding and product content</li>
+                <li>Headshots</li>
+                <li>Corporate events</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section packages-section" id="packages">
+        <div class="container">
+          <div class="packages-header reveal">
+            <h2>Package guide</h2>
+            <p>
+              Tailored sessions designed for brands and products seeking cohesive, ready-to-publish photography.
+            </p>
+          </div>
+
+          <div class="packages-list">
+            <article class="package-row reveal">
+              <div class="package-name">
+                <h3>Full collection</h3>
+              </div>
+              <ul class="package-details">
+                <li>20 retouched photos</li>
+                <li>Up to 6 product variants</li>
+                <li>Curated props and styled sets</li>
+              </ul>
+            </article>
+
+            <article class="package-row reveal">
+              <div class="package-name">
+                <h3>Standard</h3>
+              </div>
+              <ul class="package-details">
+                <li>10 retouched photos</li>
+                <li>Up to 4 product variants</li>
+                <li>Curated props and textured backdrops</li>
+              </ul>
+            </article>
+
+            <article class="package-row reveal">
+              <div class="package-name">
+                <h3>Starter</h3>
+              </div>
+              <ul class="package-details">
+                <li>5 retouched photos</li>
+                <li>Up to 2 product variants</li>
+                <li>Curated props and standard backdrops</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="packages-footer reveal">
+            <p class="packages-note">
+              All package photographs are high-resolution, retouched, and suitable for full organic commercial use.
+            </p>
+            <a href="#contact" class="btn btn-light">Book a session</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <div class="contact-card reveal">
+            <div class="contact-card-header">
+              <h2>Contact ASFIYA</h2>
+              <p>Available for commissions in Istanbul and worldwide.</p>
+            </div>
+
+            <div class="contact-grid">
+              <div class="contact-details">
+                <div class="contact-item">
+                  <span class="contact-label">Founder</span>
+                  <p>Swafiya Hilal</p>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:swafiyahilal@gmail.com">swafiyahilal@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+905348971713">+90 534 897 1713</a>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-label">Instagram</span>
+                  <a
+                    href="https://instagram.com/swafiya_hilal"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    @swafiya_hilal
+                  </a>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-label">Location</span>
+                  <p>Istanbul, Türkiye</p>
+                </div>
+              </div>
+
+              <form class="contact-form" id="contact-form">
+                <div class="form-field">
+                  <label for="name">Name</label>
+                  <input id="name" name="name" type="text" required placeholder="Your full name" />
+                </div>
+
+                <div class="form-field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" required placeholder="you@example.com" />
+                </div>
+
+                <div class="form-field">
+                  <label for="service">Session type</label>
+                  <select id="service" name="service">
+                    <option value="Full collection">Full collection package</option>
+                    <option value="Standard">Standard package</option>
+                    <option value="Starter">Starter package</option>
+                    <option value="Editorial or portrait">Editorial or portrait</option>
+                    <option value="Wedding or engagement">Wedding or engagement</option>
+                    <option value="Corporate event">Corporate event</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="message">Message</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    required
+                    placeholder="Share your preferred dates, location, and project vision."
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-dark">Send inquiry</button>
+                <p class="form-status" id="form-status" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a href="#top" class="footer-brand">ASFIYA</a>
+        <p class="footer-note">Curated · Refined · Timeless</p>
+        <p class="footer-copy">© 2027 Swafiya Hilal</p>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Image viewer">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close image viewer">
+        Close
+      </button>
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous photograph">
+        Prev
+      </button>
+      <figure class="lightbox-figure">
+        <img src="" alt="" id="lightbox-img" />
+        <figcaption>
+          <span id="lightbox-title"></span>
+          <span id="lightbox-meta"></span>
+        </figcaption>
+      </figure>
+      <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next photograph">
+        Next
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
