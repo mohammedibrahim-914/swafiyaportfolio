@@ -797,6 +797,30 @@ p {
   gap: 1rem 2rem;
 }
 
+.inline-wordmark {
+  display: inline-block;
+  width: auto;
+  vertical-align: baseline;
+}
+
+.inline-wordmark-body {
+  height: 0.92em;
+  transform: translateY(0.08em);
+  margin-inline: 0.08em;
+}
+
+.contact-heading {
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.35em;
+}
+
+.inline-wordmark-heading {
+  height: 0.78em;
+  transform: translateY(0.04em);
+}
+
 .footer-brand {
   display: inline-flex;
   align-items: center;
