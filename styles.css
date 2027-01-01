@@ -1,7 +1,9 @@
 @font-face {
-  font-family: "Beautiful Dream";
-  src: local("Beautiful Dream"),
-    url("fonts/BeautifulDream.otf") format("opentype");
+  font-family: "Vorage";
+  src: local("Vorage"),
+    url("fonts/Vorage.woff2") format("woff2"),
+    url("fonts/Vorage.otf") format("opentype"),
+    url("fonts/Vorage.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -32,10 +34,10 @@
   --border-frame: rgba(26, 22, 19, 0.28);
   --border-light: rgba(246, 244, 240, 0.24);
 
-  --font-display: "Beautiful Dream", "Cormorant Garamond", Georgia, serif;
+  --font-display: "Vorage", "Cormorant Garamond", Georgia, serif;
   --font-body: "Gafiya", "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
 
-  /* 3-size body hierarchy tuned for Beautiful Dream + Gafiya */
+  /* 3-size body hierarchy tuned for Vorage + Gafiya */
   --text-heading: clamp(2.5rem, 4.2vw, 3.75rem);
   --text-body: 1.15rem;
   --text-sm: 1rem;
@@ -477,7 +479,7 @@ p {
 }
 
 .image-frame {
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1 / 1;
   overflow: hidden;
   background-color: var(--bg-sand);
 }
