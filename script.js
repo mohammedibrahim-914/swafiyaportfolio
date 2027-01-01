@@ -50,9 +50,52 @@
     revealElements.forEach((el) => el.classList.add("is-visible"));
   }
 
-  // Category filter tabs
+  // Category filter tabs + sticky stacking deck indexes
   const filterTabs = document.querySelectorAll(".filter-tab");
-  const galleryItems = document.querySelectorAll(".gallery-item");
+  const galleryItems = Array.from(document.querySelectorAll(".gallery-item"));
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const updateStackIndices = () => {
+    const visible = galleryItems.filter((item) => !item.classList.contains("is-hidden"));
+    visible.forEach((item, index) => {
+      item.style.setProperty("--stack-index", String(index));
+      item.style.transform = "";
+    });
+  };
+
+  let ticking = false;
+  const updateStackDepth = () => {
+    ticking = false;
+    if (prefersReducedMotion) return;
+
+    const visible = galleryItems.filter((item) => !item.classList.contains("is-hidden"));
+    visible.forEach((item, index) => {
+      const next = visible[index + 1];
+      if (!next) {
+        item.style.transform = "";
+        return;
+      }
+
+      const itemRect = item.getBoundingClientRect();
+      const nextRect = next.getBoundingClientRect();
+      const overlap = Math.max(0, itemRect.bottom - nextRect.top);
+      const progress = Math.min(1, overlap / Math.max(1, itemRect.height * 0.85));
+      const scale = 1 - progress * 0.045;
+      item.style.transform = progress > 0.01 ? `scale(${scale.toFixed(4)})` : "";
+    });
+  };
+
+  const requestStackUpdate = () => {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(updateStackDepth);
+    }
+  };
+
+  window.addEventListener("scroll", requestStackUpdate, { passive: true });
+  window.addEventListener("resize", requestStackUpdate, { passive: true });
+  updateStackIndices();
+  updateStackDepth();
 
   filterTabs.forEach((tab) => {
     tab.addEventListener("click", () => {
@@ -70,6 +113,9 @@
           item.classList.add("is-visible");
         }
       });
+
+      updateStackIndices();
+      requestStackUpdate();
     });
   });
 
