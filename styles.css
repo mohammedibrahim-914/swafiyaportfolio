@@ -571,27 +571,16 @@ p {
   background-color: var(--bg-sand);
 }
 
-.about-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-  gap: clamp(2.5rem, 6vw, 5.5rem);
-  align-items: center;
-}
-
-.about-media .image-frame {
-  aspect-ratio: 1 / 1;
-}
-
-.headshot-img {
-  object-fit: cover;
-  object-position: center top;
+.about-single {
+  display: flex;
+  justify-content: center;
 }
 
 .about-copy {
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
-  max-width: 54ch;
+  max-width: 62ch;
 }
 
 .about-copy p {
