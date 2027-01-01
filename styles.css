@@ -1,3 +1,23 @@
+@font-face {
+  font-family: "Amsterline";
+  src: local("Amsterline"),
+    url("fonts/Amsterline.woff2") format("woff2"),
+    url("fonts/Amsterline.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gafiya";
+  src: local("Gafiya"),
+    url("fonts/Gafiya.woff2") format("woff2"),
+    url("fonts/Gafiya.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --bg-ivory: #f6f4f0;
   --bg-sand: #eae3da;
@@ -13,8 +33,8 @@
   --border-frame: rgba(26, 22, 19, 0.28);
   --border-light: rgba(246, 244, 240, 0.24);
 
-  --font-display: "Cormorant Garamond", Georgia, serif;
-  --font-body: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Amsterline", "Cormorant Garamond", Georgia, serif;
+  --font-body: "Gafiya", "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
 
   /* 3-size body hierarchy */
   --text-heading: clamp(2rem, 3.2vw, 2.75rem);
@@ -87,8 +107,8 @@ h3 {
 h2 {
   font-family: var(--font-display);
   font-size: var(--text-heading);
-  line-height: 1.1;
-  letter-spacing: -0.02em;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
 }
 
 h3 {
