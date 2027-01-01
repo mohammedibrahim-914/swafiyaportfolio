@@ -119,6 +119,42 @@
     });
   });
 
+  // Scroll-progress variable font-weight (300 -> 800)
+  const weightTargets = Array.from(document.querySelectorAll("[data-scroll-weight]"));
+  let weightTicking = false;
+
+  const updateScrollWeights = () => {
+    weightTicking = false;
+    if (prefersReducedMotion || !weightTargets.length) return;
+
+    const vh = window.innerHeight || 1;
+    weightTargets.forEach((el) => {
+      const container = el.closest("section") || el;
+      const rect = container.getBoundingClientRect();
+      // 0 as section enters bottom of viewport, 1 as it approaches top
+      const start = vh * 0.92;
+      const end = vh * 0.18;
+      const raw = (start - rect.top) / Math.max(1, start - end);
+      const progress = Math.max(0, Math.min(1, raw));
+      const weight = Math.round(300 + progress * 500);
+      el.style.setProperty("--scroll-weight", String(weight));
+      el.style.fontWeight = String(weight);
+    });
+  };
+
+  const requestWeightUpdate = () => {
+    if (!weightTicking) {
+      weightTicking = true;
+      window.requestAnimationFrame(updateScrollWeights);
+    }
+  };
+
+  if (weightTargets.length) {
+    window.addEventListener("scroll", requestWeightUpdate, { passive: true });
+    window.addEventListener("resize", requestWeightUpdate, { passive: true });
+    updateScrollWeights();
+  }
+
   // Lightbox viewer
   const lightbox = document.getElementById("lightbox");
   const lightboxImg = document.getElementById("lightbox-img");
