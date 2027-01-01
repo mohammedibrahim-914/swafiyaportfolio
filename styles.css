@@ -1,7 +1,7 @@
 @font-face {
-  font-family: "Amsterline";
-  src: local("Amsterline"),
-    url("fonts/Amsterline.ttf") format("truetype");
+  font-family: "Beautiful Dream";
+  src: local("Beautiful Dream"),
+    url("fonts/BeautifulDream.otf") format("opentype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -32,13 +32,13 @@
   --border-frame: rgba(26, 22, 19, 0.28);
   --border-light: rgba(246, 244, 240, 0.24);
 
-  --font-display: "Amsterline", "Cormorant Garamond", Georgia, serif;
+  --font-display: "Beautiful Dream", "Cormorant Garamond", Georgia, serif;
   --font-body: "Gafiya", "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
 
-  /* 3-size body hierarchy tuned for Amsterline + Gafiya */
-  --text-heading: clamp(3.25rem, 5.5vw, 4.75rem);
-  --text-body: 1.2rem;
-  --text-sm: 1.02rem;
+  /* 3-size body hierarchy tuned for Beautiful Dream + Gafiya */
+  --text-heading: clamp(2.5rem, 4.2vw, 3.75rem);
+  --text-body: 1.15rem;
+  --text-sm: 1rem;
 
   --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
   --container-max: 1200px;
@@ -523,7 +523,7 @@ p {
 }
 
 .statement-inner h2 {
-  font-size: clamp(3.5rem, 6.8vw, 6rem);
+  font-size: clamp(2.75rem, 5.2vw, 4.5rem);
   line-height: 1.15;
   max-width: 18ch;
 }
@@ -639,7 +639,7 @@ p {
 
 .package-name h3 {
   font-family: var(--font-display);
-  font-size: clamp(2.6rem, 4.2vw, 3.75rem);
+  font-size: clamp(2.1rem, 3.2vw, 2.85rem);
   font-weight: 400;
   line-height: 1.15;
   color: var(--text-light);
